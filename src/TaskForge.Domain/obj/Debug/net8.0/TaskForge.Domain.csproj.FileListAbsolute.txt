@@ -1,0 +1,12 @@
+/workspace/src/TaskForge.Domain/bin/Debug/net8.0/TaskForge.Domain.deps.json
+/workspace/src/TaskForge.Domain/bin/Debug/net8.0/TaskForge.Domain.dll
+/workspace/src/TaskForge.Domain/bin/Debug/net8.0/TaskForge.Domain.pdb
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.AssemblyInfoInputs.cache
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.AssemblyInfo.cs
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.csproj.CoreCompileInputs.cache
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.sourcelink.json
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.dll
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/refint/TaskForge.Domain.dll
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/TaskForge.Domain.pdb
+/workspace/src/TaskForge.Domain/obj/Debug/net8.0/ref/TaskForge.Domain.dll

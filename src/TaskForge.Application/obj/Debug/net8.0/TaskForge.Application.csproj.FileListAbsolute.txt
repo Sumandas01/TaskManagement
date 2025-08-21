@@ -1,0 +1,16 @@
+/workspace/src/TaskForge.Application/bin/Debug/net8.0/TaskForge.Application.deps.json
+/workspace/src/TaskForge.Application/bin/Debug/net8.0/TaskForge.Application.dll
+/workspace/src/TaskForge.Application/bin/Debug/net8.0/TaskForge.Application.pdb
+/workspace/src/TaskForge.Application/bin/Debug/net8.0/TaskForge.Domain.dll
+/workspace/src/TaskForge.Application/bin/Debug/net8.0/TaskForge.Domain.pdb
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.csproj.AssemblyReference.cache
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.AssemblyInfoInputs.cache
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.AssemblyInfo.cs
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.csproj.CoreCompileInputs.cache
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.sourcelink.json
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForg.E4ABCDB9.Up2Date
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.dll
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/refint/TaskForge.Application.dll
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/TaskForge.Application.pdb
+/workspace/src/TaskForge.Application/obj/Debug/net8.0/ref/TaskForge.Application.dll
