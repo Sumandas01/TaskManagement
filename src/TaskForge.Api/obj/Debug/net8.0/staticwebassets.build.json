@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "AwqhA79nZhUo4Ms8IIQ33yjgqfYmydGxbpC6HvUcVWw=",
+  "Source": "TaskForge.Api",
+  "BasePath": "_content/TaskForge.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
